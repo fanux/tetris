@@ -1,3 +1,5 @@
+
+
 ## Your star is my power :rocket: :star: :star: :star: :star: :star:
 ![](https://github.com/fanux/tetris/blob/master/img/tetris.png?raw=true)
 ## Build
@@ -25,3 +27,4 @@ $ docker run -it fanux/tetris:latest
 ```
 
 Play well in iTerm
+Controls: `a`/`d` move, `w` rotate, `s` drop, `p` pause.
